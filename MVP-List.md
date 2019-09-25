@@ -1,0 +1,19 @@
+MVP List
+
+1. Hosting on Heroku (0.5 days)
+2. New account creation, login, and guest/demo login ( 2 days)
+* Users can sign up, sign in, log out
+* Users can tryout Couchskiers before being prompted to login
+3. Spots
+* Users can upload hosting locations and travel destination
+* each host spot has a description and reviews
+4. Bookings
+* Users can book a location for specific dates
+* Users are unable to book a location which has already been booked
+5. Searching
+* Users can search for location based on travel location
+* Users can filter results based on reviews, price or host
+6. Reviews
+* Confirmed travelers can leave reviews on hosts or on specific location
+* Reviews can be updated and deleted
+7. Production README (04/13/2018, 0.5 days)
