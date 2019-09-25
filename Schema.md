@@ -1,19 +1,19 @@
 Users
-`column name       type     data        `
-`id                integer  null, false `
-`password_digest   string   null, false `
-`session_token     string   null, false `
-`email             string   null, false `
-`description       text     null, false`
+* `column name       type     data        `
+* `id                integer  null, false `
+* `password_digest   string   null, false `
+* `session_token     string   null, false `
+* `email             string   null, false `
+* `description       text     null, false`
 
 HostingLocations
-`column name       type     data        `
-`id                integer  null, false `
-`owner_id          integer  null, false, index`
-`location          string   null, false`
+* `column name       type     data        `
+* `id                integer  null, false `
+* `owner_id          integer  null, false, index`
+* `location          string   null, false`
 
 Reservations
-`hosting_location_id integer null, false`
-`dates               date    null, false`
-`reserver_id         integer null, false`
+* `hosting_location_id integer null, false`
+* `dates               date    null, false`
+* `reserver_id         integer null, false`
 
