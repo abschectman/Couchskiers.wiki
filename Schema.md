@@ -16,4 +16,5 @@ Reservations
 * `hosting_location_id -integer null, false`
 * `dates        -       date    null, false`
 * `reserver_id     -    integer null, false`
+* `description - text null,false`
 
