@@ -23,3 +23,6 @@ Bonus
 8. Events
 * Users can post, look at and sign up for events in different locations
 * Events near current location appear on the dashboard
+9. Advice
+* On bottom of location homepage local advice is displayed
+* Users can post and respond to advice
