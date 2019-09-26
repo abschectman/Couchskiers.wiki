@@ -20,10 +20,11 @@ MVP List
 7. Production README (04/13/2018, 0.5 days)
 
 Bonus
-
-8. Events
+8. Real-Time Messaging
+* Users can send and receive messages with each other
+9. Events
 * Users can post, look at and sign up for events in different locations
 * Events near current location appear on the dashboard
-9. Advice
+10. Advice
 * On bottom of location homepage local advice is displayed
 * Users can post and respond to advice
