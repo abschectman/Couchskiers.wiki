@@ -13,9 +13,10 @@ MVP List
 5. Searching
 * Users can search for location based on planned travel location or current location
 * Users can filter results based on reviews, price or host
-6. Reviews
+6. Reviews(polymorphic)
 * Confirmed travelers can leave reviews on hosts or on specific location
 * Reviews can be updated and deleted
+* Reviews can be a review or reference
 7. Production README (04/13/2018, 0.5 days)
 
 Bonus
