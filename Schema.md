@@ -18,3 +18,8 @@ Reservations
 * `reserver_id     -    integer null, false`
 * `description - text null,false`
 
+Reviews (polymorphic)
+* id - integer - null, false
+* review_type - string(user or location)
+* body- text 
+* rating - integer(1-5)
