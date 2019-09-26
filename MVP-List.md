@@ -20,6 +20,7 @@ MVP List
 7. Production README (04/13/2018, 0.5 days)
 
 Bonus
+
 8. Events
 * Users can post, look at and sign up for events in different locations
 * Events near current location appear on the dashboard
