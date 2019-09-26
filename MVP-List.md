@@ -11,9 +11,14 @@ MVP List
 * Users can book a location for specific dates
 * Users are unable to book a location which has already been booked
 5. Searching
-* Users can search for location based on travel location
+* Users can search for location based on planned travel location or current location
 * Users can filter results based on reviews, price or host
 6. Reviews
 * Confirmed travelers can leave reviews on hosts or on specific location
 * Reviews can be updated and deleted
 7. Production README (04/13/2018, 0.5 days)
+
+Bonus
+8. Events
+* Users can post, look at and sign up for events in different locations
+* Events near current location appear on the dashboard
