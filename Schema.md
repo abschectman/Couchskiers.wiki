@@ -5,6 +5,7 @@ Users
 * `session_token -    string   null, false `
 * `email   -          string   null, false `
 * `description -      text     null, false`
+* `hosting -      string    null, false`
 
 HostingLocations
 * `column name       type     data        `
@@ -13,13 +14,13 @@ HostingLocations
 * `location   -       string   null, false`
 
 Reservations
-* `hosting_location_id -integer null, false`
-* `dates        -       date    null, false`
+* `host_id -integer null, false`
+* `start_date        -       date    null, false`
+* `end_date        -       date    null, false`
 * `reserver_id     -    integer null, false`
-* `description - text null,false`
 
-Reviews (polymorphic)
+Reviews
 * `id - integer - null, false`
 * `review_type - string(user or location)`
 * `body- text `
-* `rating - integer(1-5)`
+* `rating - boolean`
