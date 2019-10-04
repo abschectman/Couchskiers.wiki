@@ -6,11 +6,11 @@ Users
 * `email   -          string   null, false `
 * `description -      text     null, false`
 * `hosting -      string    null, false`
+* `location_id - integer null, false`
 
-HostingLocations
+Locations
 * `column name       type     data        `
 * `id  -              integer  null, false `
-* `owner_id   -       integer  null, false, index`
 * `location   -       string   null, false`
 
 Reservations
