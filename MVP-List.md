@@ -7,7 +7,8 @@ MVP List
 3. Spots
 * Users can upload hosting locations and travel destination
 * each host spot has a description and reviews
-4. Bookings
+4. Bookings/Trips
+* Users can plan a trip for specific dates
 * Users can book a location for specific dates
 * Users are unable to book a location which has already been booked
 5. Searching
