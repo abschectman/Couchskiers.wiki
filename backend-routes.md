@@ -8,6 +8,8 @@ DELETE /api/session - log out
 locations
 GET /api/locations - returns locations near current or travel location
 GET /api/location/:id - returns specific location
+reservations
+POST /api/reservations - creates a new reservation
 reviews
 POST /api/reviews - adds review
 DELETE /api/reviews - deletes review
