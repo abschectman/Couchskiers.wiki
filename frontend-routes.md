@@ -1,10 +1,11 @@
 /signup
 * signupFrom
-/login
 * loginModule
 /locations
 * locations index
 /locations/:id
 * specific location
-/host/:id
-* show page for a host
+/users/:id
+* show page for a users
+/users/edit/id
+* edit page for a user
