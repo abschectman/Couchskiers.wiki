@@ -11,7 +11,8 @@ Users
 Locations
 * `column name       type     data        `
 * `id  -              integer  null, false `
-* `location   -       string   null, false`
+* `city  -       string   null, false`
+* `country -       string   null, false`
 
 Reservations
 * `host_id -integer null, false`
